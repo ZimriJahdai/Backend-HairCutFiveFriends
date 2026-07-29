@@ -30,6 +30,7 @@ const middlewares = (app) => {
     app.use(express.json({ limit: '10mb' }));
     app.use(express.urlencoded({ extended: true, limit: '10mb' }));
     app.use(cors(corsOptions));
+    //app.options('*', cors(corsOptions)); // Manejar explícitamente las solicitudes preflight OPTIONS
     app.use(helmet(helmetConfiguration));
     app.use(morgan('dev'));
 };
@@ -45,18 +46,18 @@ const routes = (app) => {
     });
 
     // ── Rutas de negocio ──────────────────────────────────────────────────────
-    app.use(`${BASE_PATH}/haircuts`,      haircutRoutes);
-    app.use(`${BASE_PATH}/service`,       serviceRoutes);
-    app.use(`${BASE_PATH}/review`,        reviewRoutes);
-    app.use(`${BASE_PATH}/clients`,       clientRoutes);
-    app.use(`${BASE_PATH}/barbers`,       barberRoutes);
-    app.use(`${BASE_PATH}/favorites`,     favoritesRoutes);
-    app.use(`${BASE_PATH}/appointments`,  appointmentRoutes);
-    app.use(`${BASE_PATH}/sales`,         saleRoutes);
-    app.use(`${BASE_PATH}/detail-sales`,  detailSaleRoutes);
-    app.use(`${BASE_PATH}/invoice`,       invoiceRoutes);
-    app.use(`${BASE_PATH}/statistics`,    statisticsRoutes);
-    app.use(`${BASE_PATH}/products`,      productRoutes);
+    app.use(`${BASE_PATH}/haircuts`, haircutRoutes);
+    app.use(`${BASE_PATH}/service`, serviceRoutes);
+    app.use(`${BASE_PATH}/review`, reviewRoutes);
+    app.use(`${BASE_PATH}/clients`, clientRoutes);
+    app.use(`${BASE_PATH}/barbers`, barberRoutes);
+    app.use(`${BASE_PATH}/favorites`, favoritesRoutes);
+    app.use(`${BASE_PATH}/appointments`, appointmentRoutes);
+    app.use(`${BASE_PATH}/sales`, saleRoutes);
+    app.use(`${BASE_PATH}/detail-sales`, detailSaleRoutes);
+    app.use(`${BASE_PATH}/invoice`, invoiceRoutes);
+    app.use(`${BASE_PATH}/statistics`, statisticsRoutes);
+    app.use(`${BASE_PATH}/products`, productRoutes);
 
     // ── Swagger ───────────────────────────────────────────────────────────────
     app.use(`${BASE_PATH}/api-docs`, swaggerUi.serve, swaggerUi.setup(swaggerSpec));
@@ -72,7 +73,7 @@ const routes = (app) => {
 
 export const initServer = async () => {
     const app = express();
-    const PORT = process.env.PORT || 3006;
+    const PORT = process.env.PORT || 8080;
     app.set('trust proxy', 1);
 
     try {

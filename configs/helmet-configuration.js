@@ -6,7 +6,12 @@ export const helmetConfiguration = {
       scriptSrc: ["'self'", "'unsafe-inline'"],
       styleSrc: ["'self'", "'unsafe-inline'"],
       imgSrc: ["'self'", 'data:', 'blob:'],
-      connectSrc: ["'self'"],
+      connectSrc: [
+        "'self'",
+        'https://movil-haircutfivefriends-production.up.railway.app',
+        'https://authservice-haircutfivefriends-production.up.railway.app',
+        'https://frontend-haircutfivefriends-production.up.railway.app',
+      ],
       fontSrc: ["'self'"],
       objectSrc: ["'none'"],
       baseUri: ["'self'"],
