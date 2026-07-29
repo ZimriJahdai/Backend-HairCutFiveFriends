@@ -24,7 +24,7 @@ export const seedDatabase = async () => {
                 {
                     name: 'Pompadour Moderno',
                     description: 'Peinado alto hacia atrás con volumen en la parte superior y lados cortos.',
-                    imageRef: null,
+                    imageRef: 'https://res.cloudinary.com/djuxr89ny/image/upload/v1785366197/HaircutFiveFriends/images/pompadour.jpg',
                     faceTypeRecommended: 'CUADRADO'
                 },
                 {
@@ -50,7 +50,7 @@ export const seedDatabase = async () => {
                     pointsPrice: 85,
                     stock: 50,
                     category: 'WAX',
-                    image: null,
+                    image: 'https://res.cloudinary.com/djuxr89ny/image/upload/v1785366198/HaircutFiveFriends/images/hair-wax.jpg',
                     status: 'active'
                 },
                 {
@@ -125,6 +125,7 @@ export const seedDatabase = async () => {
                     email: 'juan@barberia.com',
                     password: 'Barbero1234!',
                     phone: '55551234',
+                    profilePicture: 'https://res.cloudinary.com/djuxr89ny/image/upload/v1785366207/HaircutFiveFriends/images/barbero-juan.jpg',
                     schedule: [
                         { days: 'Lunes a Viernes', hours: '09:00 - 18:00' },
                         { days: 'Sábado', hours: '09:00 - 14:00' }
@@ -136,6 +137,7 @@ export const seedDatabase = async () => {
                     email: 'carlos@barberia.com',
                     password: 'Barbero1234!',
                     phone: '55555678',
+                    profilePicture: 'https://res.cloudinary.com/djuxr89ny/image/upload/v1785366209/HaircutFiveFriends/images/barbero-carlos.jpg',
                     schedule: [
                         { days: 'Lunes a Viernes', hours: '10:00 - 19:00' },
                         { days: 'Sábado', hours: '09:00 - 16:00' }
