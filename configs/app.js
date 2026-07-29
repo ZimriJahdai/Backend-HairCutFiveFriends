@@ -30,7 +30,7 @@ const middlewares = (app) => {
     app.use(express.json({ limit: '10mb' }));
     app.use(express.urlencoded({ extended: true, limit: '10mb' }));
     app.use(cors(corsOptions));
-    app.options('*', cors(corsOptions)); // Manejar explicitamente las solicitudes preflight OPTIONS
+    // cors(corsOptions) ya maneja automáticamente las solicitudes preflight OPTIONS
     app.use(helmet(helmetConfiguration));
     app.use(morgan('dev'));
 };
