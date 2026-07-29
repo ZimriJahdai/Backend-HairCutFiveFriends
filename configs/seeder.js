@@ -18,19 +18,19 @@ export const seedDatabase = async () => {
                 {
                     name: 'Fade Clásico',
                     description: 'Un desvanecido clásico que va desde la piel hasta la parte superior de forma suave.',
-                    imageRef: 'https://res.cloudinary.com/djuxr89ny/image/upload/v1700000000/classic-fade.jpg',
+                    imageRef: 'https://res.cloudinary.com/djuxr89ny/image/upload/v1785365256/HaircutFiveFriends/images/classic-fade.jpg',
                     faceTypeRecommended: 'OVALADO'
                 },
                 {
                     name: 'Pompadour Moderno',
                     description: 'Peinado alto hacia atrás con volumen en la parte superior y lados cortos.',
-                    imageRef: 'https://res.cloudinary.com/djuxr89ny/image/upload/v1700000000/pompadour.jpg',
+                    imageRef: null,
                     faceTypeRecommended: 'CUADRADO'
                 },
                 {
                     name: 'Buzz Cut',
                     description: 'Corte muy corto y uniforme ideal para caras redondas u ovaladas.',
-                    imageRef: 'https://res.cloudinary.com/djuxr89ny/image/upload/v1700000000/buzz-cut.jpg',
+                    imageRef: 'https://res.cloudinary.com/djuxr89ny/image/upload/v1785365257/HaircutFiveFriends/images/buzz-cut.jpg',
                     faceTypeRecommended: 'REDONDO'
                 }
             ];
@@ -50,7 +50,7 @@ export const seedDatabase = async () => {
                     pointsPrice: 85,
                     stock: 50,
                     category: 'WAX',
-                    image: 'https://res.cloudinary.com/djuxr89ny/image/upload/v1700000000/hair-wax.jpg',
+                    image: null,
                     status: 'active'
                 },
                 {
@@ -60,7 +60,7 @@ export const seedDatabase = async () => {
                     pointsPrice: 120,
                     stock: 30,
                     category: 'SHAMPOO',
-                    image: 'https://res.cloudinary.com/djuxr89ny/image/upload/v1700000000/shampoo.jpg',
+                    image: 'https://res.cloudinary.com/djuxr89ny/image/upload/v1785365259/HaircutFiveFriends/images/shampoo.jpg',
                     status: 'active'
                 },
                 {
@@ -70,7 +70,7 @@ export const seedDatabase = async () => {
                     pointsPrice: 95,
                     stock: 25,
                     category: 'BEARD_OIL',
-                    image: 'https://res.cloudinary.com/djuxr89ny/image/upload/v1700000000/beard-oil.jpg',
+                    image: 'https://res.cloudinary.com/djuxr89ny/image/upload/v1785365260/HaircutFiveFriends/images/beard-oil.jpg',
                     status: 'active'
                 }
             ];
