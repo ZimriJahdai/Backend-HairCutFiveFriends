@@ -1,6 +1,6 @@
 const allowedOrigins = [
-    'https://movil-haircutfivefriends-production.up.railway.app',
-    'https://authservice-haircutfivefriends-production.up.railway.app',
+    'https://movil-haircutfivefriends-production.up.railway.app/',
+    'https://authservice-haircutfivefriends-production.up.railway.app/',
     'https://frontend-haircutfivefriends-production.up.railway.app',
     'http://localhost:5173',
     'http://localhost:3000',
