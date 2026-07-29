@@ -82,7 +82,7 @@ export const initServer = async () => {
         middlewares(app);
         routes(app);
 
-        app.listen(PORT, () => {
+        app.listen(PORT, '0.0.0.0', () => {
             console.log(`HaircutFiveFriends server is running on port ${PORT}`);
             console.log(`Health check: http://localhost:${PORT}${BASE_PATH}/Health`);
         });
